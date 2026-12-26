@@ -26,7 +26,7 @@ jobs:
           playwright install --with-deps chromium
 
       - name: Run Playwright tests
-        run: pytest --headed=false
+        run: pytest 
 
       - name: Upload trace & failure artifacts
         if: failure()

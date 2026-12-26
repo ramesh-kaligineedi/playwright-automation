@@ -1,0 +1,10 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Playwright generated artifacts
+test-results/
+playwright-report/
+.auth/
